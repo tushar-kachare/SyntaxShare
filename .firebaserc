@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "blogg-ae1b1"
+  },
+  "targets": {
+    "blogg-ae1b1": {
+      "hosting": {
+        "syntaxshare": [
+          "syntaxshare-dev"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
